@@ -1,0 +1,6 @@
+Grades Report
+=======
+Student: Alice_Smith | Average 81.66666666666667
+Student: C | Average: Below Passing | Warning: Low Grade
+Student: Michael_Corleone | Average 91.66666666666667
+Student: E | Average: Below Passing | Warning: Low Grade
