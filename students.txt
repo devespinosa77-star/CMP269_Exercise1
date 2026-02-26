@@ -1,0 +1,5 @@
+Alice_Smith 85 90 70 
+Bob_Jones 70 Error 90
+Carlos_Rivra 55 58 60 
+Michael_Corleone 92 88 95
+Ethan_Brown 40 50 45
